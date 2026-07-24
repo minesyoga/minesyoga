@@ -32,3 +32,9 @@ GitHub will then show the DNS records needed. In Squarespace Domains, edit the D
 - `contact.html` — Contact
 - `assets/styles.css` — Design
 - `assets/site.js` — Mobile navigation
+
+## Photo update
+
+This version includes optimized WebP photographs in `assets/images/`.
+
+Upload the entire project to GitHub, replacing existing HTML and CSS files and adding the new `assets/images` folder.
