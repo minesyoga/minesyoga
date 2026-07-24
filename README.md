@@ -38,3 +38,9 @@ GitHub will then show the DNS records needed. In Squarespace Domains, edit the D
 This version includes optimized WebP photographs in `assets/images/`.
 
 Upload the entire project to GitHub, replacing existing HTML and CSS files and adding the new `assets/images` folder.
+
+
+## Compact photo layout
+
+This version uses smaller centered photo cards rather than large full-screen images.
+Upload all files to replace the previous version.
