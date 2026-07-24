@@ -201,50 +201,107 @@
 }
 
 
-/* Homepage refinement: smaller opening headline and tighter hero image */
+/* Final adjustment pass */
+.hero{
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 72px 5vw 88px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  align-items: center;
+}
+.hero-copy{
+  padding: 0;
+}
 .hero-copy h1{
-  font-size: clamp(2.4rem, 4.5vw, 4.35rem);
-  line-height: 1.06;
-  max-width: 10.5ch;
+  font-size: clamp(2.7rem, 4.8vw, 4.8rem);
+  line-height: 1.05;
+  max-width: 11ch;
 }
 .hero-copy .lead{
-  font-size: 1rem;
   max-width: 34rem;
 }
-.hero-copy .eyebrow{
-  margin-bottom: 14px;
-}
 .hero-photo{
-  width: min(100%, 620px);
+  margin: 0;
+  width: 100%;
+  max-width: 640px;
+  justify-self: center;
+  overflow: hidden;
+  background: var(--sand);
+  border-radius: 0;
 }
 .hero-photo img{
-  aspect-ratio: 5 / 4;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 34%;
+  object-position: center center;
+}
+
+/* About image on homepage and About page */
+.portrait-photo,
+.portrait-photo.tall{
+  width: min(100%, 430px);
+  min-height: 0;
+  overflow: hidden;
+  background: var(--sand);
+  justify-self: center;
+  margin: 0;
+}
+.portrait-photo img,
+.portrait-photo.tall img{
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+  min-height: 0;
 }
 
 @media(max-width:980px){
-  .hero-copy h1{
-    font-size: clamp(2.3rem, 6vw, 3.8rem);
+  .hero{
+    grid-template-columns: 1fr;
+    padding-top: 58px;
+    gap: 42px;
   }
   .hero-photo{
-    width: min(100%, 640px);
+    max-width: 620px;
+  }
+  .hero-copy h1{
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+  .portrait-photo,
+  .portrait-photo.tall{
+    width: min(100%, 400px);
   }
 }
 
 @media(max-width:600px){
+  .hero{
+    padding: 46px 6vw 64px;
+    gap: 34px;
+  }
   .hero-copy h1{
-    font-size: 2.55rem;
+    font-size: 2.75rem;
     max-width: 11ch;
   }
-  .hero-copy .lead{
-    font-size: .98rem;
-  }
   .hero-photo{
-    width: 100%;
+    max-width: 100%;
   }
   .hero-photo img{
     aspect-ratio: 4 / 5;
     object-position: center 28%;
+  }
+  .portrait-photo,
+  .portrait-photo.tall{
+    width: min(100%, 340px);
+  }
+  .portrait-photo img,
+  .portrait-photo.tall img{
+    aspect-ratio: 4 / 5;
+    object-position: center 14%;
   }
 }

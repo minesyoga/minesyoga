@@ -46,6 +46,6 @@ This version uses smaller centered photo cards rather than large full-screen ima
 Upload all files to replace the previous version.
 
 
-## Latest update
-- Reduced the homepage opening headline size
-- Tighter crop on the homepage meditation photo to remove the belly button ring
+## Final adjustments
+- Restored the homepage hero to a 50/50 split layout with the seated eyes-closed photo larger and centered on the right
+- Cropped the About portrait more tightly so it does not show below the waist
