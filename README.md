@@ -44,3 +44,8 @@ Upload the entire project to GitHub, replacing existing HTML and CSS files and a
 
 This version uses smaller centered photo cards rather than large full-screen images.
 Upload all files to replace the previous version.
+
+
+## Latest update
+- Reduced the homepage opening headline size
+- Tighter crop on the homepage meditation photo to remove the belly button ring

@@ -199,3 +199,52 @@
     padding-bottom:68px;
   }
 }
+
+
+/* Homepage refinement: smaller opening headline and tighter hero image */
+.hero-copy h1{
+  font-size: clamp(2.4rem, 4.5vw, 4.35rem);
+  line-height: 1.06;
+  max-width: 10.5ch;
+}
+.hero-copy .lead{
+  font-size: 1rem;
+  max-width: 34rem;
+}
+.hero-copy .eyebrow{
+  margin-bottom: 14px;
+}
+.hero-photo{
+  width: min(100%, 620px);
+}
+.hero-photo img{
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: center 34%;
+}
+
+@media(max-width:980px){
+  .hero-copy h1{
+    font-size: clamp(2.3rem, 6vw, 3.8rem);
+  }
+  .hero-photo{
+    width: min(100%, 640px);
+  }
+}
+
+@media(max-width:600px){
+  .hero-copy h1{
+    font-size: 2.55rem;
+    max-width: 11ch;
+  }
+  .hero-copy .lead{
+    font-size: .98rem;
+  }
+  .hero-photo{
+    width: 100%;
+  }
+  .hero-photo img{
+    aspect-ratio: 4 / 5;
+    object-position: center 28%;
+  }
+}
