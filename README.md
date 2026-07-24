@@ -1,16 +1,34 @@
-## Hi there 👋
+# Mine's Yoga website
 
-<!--
-**minesyoga/minesyoga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A lightweight static website. No build command or framework is required.
 
-Here are some ideas to get you started:
+## Before publishing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. Open `contact.html`.
+2. Replace every instance of `REPLACE-WITH-YOUR-EMAIL` with your real email address.
+3. Optionally replace the abstract Miné image blocks with your own photographs later.
+
+## Fastest publishing method: GitHub Pages
+
+1. Upload all files and folders in this project to the root of the `minesyoga/minesyoga` repository.
+2. In GitHub, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch **main** and folder **/(root)**, then click **Save**.
+5. GitHub will provide a temporary address such as `https://minesyoga.github.io/minesyoga/`.
+
+## Custom domain
+
+In GitHub **Settings → Pages**, enter `minesyoga.com` under **Custom domain**.
+
+GitHub will then show the DNS records needed. In Squarespace Domains, edit the DNS settings for `minesyoga.com` to match those records. Do not cancel the Squarespace domain subscription; only cancel the website subscription after the new website works.
+
+## Files
+
+- `index.html` — Home
+- `about.html` — About
+- `corporate.html` — Corporate Wellness
+- `yoga.html` — Private Yoga
+- `children.html` — Children's Yoga
+- `contact.html` — Contact
+- `assets/styles.css` — Design
+- `assets/site.js` — Mobile navigation
