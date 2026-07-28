@@ -86,3 +86,15 @@ have granted appropriate permission for website use.
 - Cropped both Private Yoga images to reduce extra sky.
 - Replaced the Children's Yoga family image with a clearer mother-and-baby image where both faces are visible.
 - Contact form remains connected to FormSubmit. The first live submission may require activating the form via an email sent to minesyoga@gmail.com. After deployment, send one test inquiry and check that inbox for any activation/verification email.
+
+
+## Clean photo-layout rebuild
+
+This revision fixes the laptop/Chrome display issue by:
+- replacing the accumulated photo CSS with one definitive layout;
+- using a new stylesheet filename to bypass browser caching;
+- using new versioned image filenames to bypass cached crops;
+- displaying pre-cropped images at their natural aspect ratios;
+- removing browser-side object-fit cropping from all main photo sections.
+
+Upload the entire package, including the new stylesheet and all v3 image files.
