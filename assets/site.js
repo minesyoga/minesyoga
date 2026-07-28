@@ -1,8 +1,18 @@
-const button = document.querySelector('.menu-button');
-const nav = document.querySelector('.site-header nav');
-if (button && nav) {
-  button.addEventListener('click', () => {
-    nav.classList.toggle('open');
-    button.textContent = nav.classList.contains('open') ? 'Close' : 'Menu';
+const menuButton = document.querySelector('.menu-button');
+const nav = document.querySelector('#site-nav');
+
+if (menuButton && nav) {
+  menuButton.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    menuButton.textContent = isOpen ? 'Close' : 'Menu';
+  });
+
+  nav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = 'Menu';
+    });
   });
 }
