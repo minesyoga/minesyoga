@@ -51,3 +51,30 @@ The corporate names remain in a clean editorial text list rather than a logo row
 A genuine corporate or group-session photograph should be added later when an approved image is available.
 
 Before publishing named testimonials, confirm permission to use each first name.
+
+
+## Photo sizing revision
+
+- Homepage hero photo is centered and limited to about half of the desktop layout.
+- Corporate, Private Yoga, and Children's Yoga hero photos are centered and limited to about one third of the desktop layout.
+- About and secondary photos have smaller maximum widths.
+- Tablet and mobile images are capped so they do not fill the entire screen.
+
+
+## Selected-photo update
+
+Photos chosen from the newest uploads:
+- Homepage personal section: warm smiling prayer image, cropped above the waist
+- About page: smiling hand-over-heart portrait, cropped above the waist
+- Children's Yoga hero: authentic class photo
+- Children's Yoga secondary section: playful family-yoga image
+
+The original homepage eyes-closed prayer photo remains as the main hero because it
+best matches the requested calm 50/50 opening layout.
+
+The Corporate Wellness and Private Yoga images remain unchanged because the new
+uploads did not show an actual workplace session and the existing images communicate
+those services more clearly.
+
+Before publishing the children's class photo, confirm that the school and families
+have granted appropriate permission for website use.
