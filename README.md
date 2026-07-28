@@ -98,3 +98,11 @@ This revision fixes the laptop/Chrome display issue by:
 - removing browser-side object-fit cropping from all main photo sections.
 
 Upload the entire package, including the new stylesheet and all v3 image files.
+
+
+## Corporate Wellness photo
+
+Added a second Corporate Wellness photo in a new “Your facilitator” section.
+The portrait is centered, cropped above the waist, and limited to approximately
+one third of the desktop layout. A new v4 stylesheet filename is used to prevent
+Chrome from showing the cached previous layout.
