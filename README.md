@@ -78,3 +78,11 @@ those services more clearly.
 
 Before publishing the children's class photo, confirm that the school and families
 have granted appropriate permission for website use.
+
+
+## Latest refinements
+- Cropped the homepage hero image to reduce sky and center Miné more clearly.
+- Cropped the homepage second image to reduce sky and keep Miné more centered.
+- Cropped both Private Yoga images to reduce extra sky.
+- Replaced the Children's Yoga family image with a clearer mother-and-baby image where both faces are visible.
+- Contact form remains connected to FormSubmit. The first live submission may require activating the form via an email sent to minesyoga@gmail.com. After deployment, send one test inquiry and check that inbox for any activation/verification email.

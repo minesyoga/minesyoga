@@ -877,3 +877,14 @@ strong { font-weight: 650; }
     width: min(74vw, 290px);
   }
 }
+
+
+/* July 2026 crop refinements */
+.hero-photo img {
+  object-position: center center;
+}
+.family-yoga-feature figure img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center center;
+}
